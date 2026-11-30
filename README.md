@@ -2,7 +2,7 @@
 
 ## Incident logistique · Des livraisons comptées deux fois
 
-**Durée indicative** 60 minutes · **Prérequis** Git, Python 3.12, Claude Code et accès au projet Github d’exercice.
+**Durée indicative** 60 minutes · **Prérequis** Git, Python 3.12, Claude Code et accès au projet GitLab d’exercice.
 
 La DSI maintient le flux qui alimente le tableau de bord des expéditions depuis le système de gestion du transport (TMS). Après une interruption, un transporteur renvoie une partie de son lot. Le traitement republie des événements déjà reçus et le tableau de bord compte certaines livraisons deux fois. L’exploitation doit pouvoir rejouer le lot sans fausser les chiffres.
 
