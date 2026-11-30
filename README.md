@@ -1,4 +1,4 @@
-# Atelier Claude Code et GitHub CI/CD
+# Atelier Claude Code et GitLab CI/CD
 
 ## Incident logistique · Des livraisons comptées deux fois
 
@@ -6,7 +6,7 @@
 
 La DSI maintient le flux qui alimente le tableau de bord des expéditions depuis le système de gestion du transport (TMS). Après une interruption, un transporteur renvoie une partie de son lot. Le traitement republie des événements déjà reçus et le tableau de bord compte certaines livraisons deux fois. L’exploitation doit pouvoir rejouer le lot sans fausser les chiffres.
 
-**Mission** Corriger le traitement avec Claude Code, prouver le comportement par des tests et livrer une merge request GitHub avec un pipeline au vert. Le code et les données de cet atelier sont fictifs.
+**Mission** Corriger le traitement avec Claude Code, prouver le comportement par des tests et livrer une merge request GitLab avec un pipeline au vert. Le code et les données de cet atelier sont fictifs.
 
 ### Le comportement attendu
 
@@ -21,9 +21,9 @@ La sortie conserve l’ordre d’arrivée et les données des événements reten
 
 ## 1. Diagnostiquer l’incident · 15 min
 
-1. Clonez le dépôt depuis le bouton **Code** de GitHub.
+1. Clonez le dépôt depuis le bouton **Code** de GitLab.
 2. Créez une branche dédiée. Remplacez `prenom` par votre prénom.
-3. Reproduisez le job `tests` du pipeline GitHub. Un échec sur le rejeu est attendu au départ.
+3. Reproduisez le job `tests` du pipeline GitLab. Un échec sur le rejeu est attendu au départ.
 
 ```bash
 git switch -c exercice/prenom-flux-transporteur
@@ -62,7 +62,7 @@ git commit -m "Dédupliquer les événements transporteur rejoués"
 git push -u origin HEAD
 ```
 
-Ouvrez une **merge request en brouillon** vers la branche par défaut depuis GitHub. Si vous utilisez déjà la CLI GitHub, la commande `glab mr create --draft --fill` est également possible après authentification.
+Ouvrez une **merge request en brouillon** vers la branche par défaut depuis GitLab. Si vous utilisez déjà la CLI GitLab, la commande `glab mr create --draft --fill` est également possible après authentification.
 
 Dans la description de la MR, indiquez la cause de l’incident, la règle de déduplication, les cas testés et le lien vers le pipeline. Vérifiez que le job `tests` réussit sur le dernier commit de la MR. Présentez le diff à un binôme avant toute fusion.
 
