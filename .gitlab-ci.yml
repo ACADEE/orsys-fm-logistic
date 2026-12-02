@@ -31,7 +31,7 @@ g1-e1-refacto:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe1-14-decembre/equipe-1-reseau/**/*"]
+        paths: ["groupe1-14-decembre/equipe-1-reseau/refacto/**/*"]
         compare_to: refs/heads/main
 
 g1-e1-prototype:
@@ -41,7 +41,7 @@ g1-e1-prototype:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe1-14-decembre/equipe-1-reseau/**/*"]
+        paths: ["groupe1-14-decembre/equipe-1-reseau/prototype/**/*"]
         compare_to: refs/heads/main
 
 g1-e2-refacto:
@@ -51,7 +51,7 @@ g1-e2-refacto:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe1-14-decembre/equipe-2-integration-cloud/**/*"]
+        paths: ["groupe1-14-decembre/equipe-2-integration-cloud/refacto/**/*"]
         compare_to: refs/heads/main
 
 g1-e2-prototype:
@@ -61,7 +61,7 @@ g1-e2-prototype:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe1-14-decembre/equipe-2-integration-cloud/**/*"]
+        paths: ["groupe1-14-decembre/equipe-2-integration-cloud/prototype/**/*"]
         compare_to: refs/heads/main
 
 g1-e3-refacto:
@@ -71,7 +71,7 @@ g1-e3-refacto:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe1-14-decembre/equipe-3-cybersecurite/**/*"]
+        paths: ["groupe1-14-decembre/equipe-3-cybersecurite/refacto/**/*"]
         compare_to: refs/heads/main
 
 g1-e3-prototype:
@@ -81,7 +81,7 @@ g1-e3-prototype:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe1-14-decembre/equipe-3-cybersecurite/**/*"]
+        paths: ["groupe1-14-decembre/equipe-3-cybersecurite/prototype/**/*"]
         compare_to: refs/heads/main
 
 g1-e4-refacto:
@@ -91,7 +91,7 @@ g1-e4-refacto:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe1-14-decembre/equipe-4-projet-integration/**/*"]
+        paths: ["groupe1-14-decembre/equipe-4-projet-integration/refacto/**/*"]
         compare_to: refs/heads/main
 
 g1-e4-prototype:
@@ -101,7 +101,7 @@ g1-e4-prototype:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe1-14-decembre/equipe-4-projet-integration/**/*"]
+        paths: ["groupe1-14-decembre/equipe-4-projet-integration/prototype/**/*"]
         compare_to: refs/heads/main
 
 g2-e1-refacto:
@@ -111,7 +111,7 @@ g2-e1-refacto:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-1-developpement/**/*"]
+        paths: ["groupe2-15-decembre/equipe-1-developpement/refacto/**/*"]
         compare_to: refs/heads/main
 
 g2-e1-prototype:
@@ -121,7 +121,7 @@ g2-e1-prototype:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-1-developpement/**/*"]
+        paths: ["groupe2-15-decembre/equipe-1-developpement/prototype/**/*"]
         compare_to: refs/heads/main
 
 g2-e2-refacto:
@@ -131,7 +131,7 @@ g2-e2-refacto:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-2-integration-applicative/**/*"]
+        paths: ["groupe2-15-decembre/equipe-2-integration-applicative/refacto/**/*"]
         compare_to: refs/heads/main
 
 g2-e2-prototype:
@@ -141,7 +141,7 @@ g2-e2-prototype:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-2-integration-applicative/**/*"]
+        paths: ["groupe2-15-decembre/equipe-2-integration-applicative/prototype/**/*"]
         compare_to: refs/heads/main
 
 g2-e3-refacto:
@@ -151,7 +151,7 @@ g2-e3-refacto:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-3-integration-donnees/**/*"]
+        paths: ["groupe2-15-decembre/equipe-3-integration-donnees/refacto/**/*"]
         compare_to: refs/heads/main
 
 g2-e3-prototype:
@@ -161,7 +161,7 @@ g2-e3-prototype:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-3-integration-donnees/**/*"]
+        paths: ["groupe2-15-decembre/equipe-3-integration-donnees/prototype/**/*"]
         compare_to: refs/heads/main
 
 g2-e4-refacto:
@@ -171,7 +171,7 @@ g2-e4-refacto:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-4-integration-flux/**/*"]
+        paths: ["groupe2-15-decembre/equipe-4-integration-flux/refacto/**/*"]
         compare_to: refs/heads/main
 
 g2-e4-prototype:
@@ -181,7 +181,7 @@ g2-e4-prototype:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-4-integration-flux/**/*"]
+        paths: ["groupe2-15-decembre/equipe-4-integration-flux/prototype/**/*"]
         compare_to: refs/heads/main
 
 g2-e5-refacto:
@@ -191,7 +191,7 @@ g2-e5-refacto:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-5-pilotage/**/*"]
+        paths: ["groupe2-15-decembre/equipe-5-pilotage/refacto/**/*"]
         compare_to: refs/heads/main
 
 g2-e5-prototype:
@@ -201,5 +201,5 @@ g2-e5-prototype:
     - python -m unittest discover -v
   rules:
     - changes:
-        paths: ["groupe2-15-decembre/equipe-5-pilotage/**/*"]
+        paths: ["groupe2-15-decembre/equipe-5-pilotage/prototype/**/*"]
         compare_to: refs/heads/main
