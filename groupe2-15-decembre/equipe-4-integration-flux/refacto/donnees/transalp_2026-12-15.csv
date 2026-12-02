@@ -1,0 +1,8 @@
+num_exp;code_statut;date_evt;heure_evt;ville;commentaire
+EXP-3001;ENC;15/12/2026;06:40;Fontaine;
+EXP-3001;LIV;15/12/2026;11:05;Grenoble;Remis en main propre
+EXP-3002;RET;15/12/2026;09:12;Lyon;Destinataire absent
+EXP-3003;XXX;15/12/2026;10:00;Lyon;
+EXP-3004;LIV;2026-12-15;10:30;Valence;
+EXP-3005;ENL;15/12/2026;07:55;Fontaine;
+;LIV;15/12/2026;12:00;Lyon;

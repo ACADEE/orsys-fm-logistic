@@ -1,0 +1,10 @@
+shipment_id;carrier_id;status;weight_kg;site
+EXP-1001;geodis-fictif;DELIVERED;12,5;LYON-01
+EXP-1002;GEODIS-FICTIF;IN_TRANSIT;8;LYON-01
+EXP-1003;transalp-fictif;delivered;40.25;FONTAINE-02
+EXP-1004;transalp-fictif;LOST;3;FONTAINE-02
+EXP-1005;rhenus-fictif;CREATED;;ECOUEN-03
+EXP-1006;rhenus-fictif;PICKED_UP;-2;ECOUEN-03
+EXP-1007;rhenus-fictif;IN_TRANSIT;abc;ECOUEN-03
+EXP-1008; ;DELIVERED;5;LYON-01
+EXP-1009;geodis-fictif;RETURNED;1,75;LYON-01

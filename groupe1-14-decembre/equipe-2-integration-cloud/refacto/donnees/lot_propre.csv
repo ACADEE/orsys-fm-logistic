@@ -1,0 +1,3 @@
+shipment_id;carrier_id;status;weight_kg;site
+EXP-2001;geodis-fictif;DELIVERED;10;LYON-01
+EXP-2002;transalp-fictif;IN_TRANSIT;5,5;FONTAINE-02

@@ -1,0 +1,205 @@
+# Pipeline des exercices de la formation Claude Code FM Logistic.
+# Chaque job ne se lance que si la branche modifie son dossier (comparaison avec main).
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_PIPELINE_SOURCE == "web"'
+    - if: '$CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS'
+      when: never
+    - if: '$CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH'
+
+default:
+  image: python:3.12-slim
+
+stages: [test]
+
+incident-livraisons:
+  stage: test
+  script:
+    - cd incident-livraisons-doublons
+    - python -m unittest discover -v
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "web"'
+    - changes:
+        paths: ["incident-livraisons-doublons/**/*"]
+        compare_to: refs/heads/main
+
+g1-e1-refacto:
+  stage: test
+  script:
+    - cd groupe1-14-decembre/equipe-1-reseau/refacto
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe1-14-decembre/equipe-1-reseau/**/*"]
+        compare_to: refs/heads/main
+
+g1-e1-prototype:
+  stage: test
+  script:
+    - cd groupe1-14-decembre/equipe-1-reseau/prototype
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe1-14-decembre/equipe-1-reseau/**/*"]
+        compare_to: refs/heads/main
+
+g1-e2-refacto:
+  stage: test
+  script:
+    - cd groupe1-14-decembre/equipe-2-integration-cloud/refacto
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe1-14-decembre/equipe-2-integration-cloud/**/*"]
+        compare_to: refs/heads/main
+
+g1-e2-prototype:
+  stage: test
+  script:
+    - cd groupe1-14-decembre/equipe-2-integration-cloud/prototype
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe1-14-decembre/equipe-2-integration-cloud/**/*"]
+        compare_to: refs/heads/main
+
+g1-e3-refacto:
+  stage: test
+  script:
+    - cd groupe1-14-decembre/equipe-3-cybersecurite/refacto
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe1-14-decembre/equipe-3-cybersecurite/**/*"]
+        compare_to: refs/heads/main
+
+g1-e3-prototype:
+  stage: test
+  script:
+    - cd groupe1-14-decembre/equipe-3-cybersecurite/prototype
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe1-14-decembre/equipe-3-cybersecurite/**/*"]
+        compare_to: refs/heads/main
+
+g1-e4-refacto:
+  stage: test
+  script:
+    - cd groupe1-14-decembre/equipe-4-projet-integration/refacto
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe1-14-decembre/equipe-4-projet-integration/**/*"]
+        compare_to: refs/heads/main
+
+g1-e4-prototype:
+  stage: test
+  script:
+    - cd groupe1-14-decembre/equipe-4-projet-integration/prototype
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe1-14-decembre/equipe-4-projet-integration/**/*"]
+        compare_to: refs/heads/main
+
+g2-e1-refacto:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-1-developpement/refacto
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-1-developpement/**/*"]
+        compare_to: refs/heads/main
+
+g2-e1-prototype:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-1-developpement/prototype
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-1-developpement/**/*"]
+        compare_to: refs/heads/main
+
+g2-e2-refacto:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-2-integration-applicative/refacto
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-2-integration-applicative/**/*"]
+        compare_to: refs/heads/main
+
+g2-e2-prototype:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-2-integration-applicative/prototype
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-2-integration-applicative/**/*"]
+        compare_to: refs/heads/main
+
+g2-e3-refacto:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-3-integration-donnees/refacto
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-3-integration-donnees/**/*"]
+        compare_to: refs/heads/main
+
+g2-e3-prototype:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-3-integration-donnees/prototype
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-3-integration-donnees/**/*"]
+        compare_to: refs/heads/main
+
+g2-e4-refacto:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-4-integration-flux/refacto
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-4-integration-flux/**/*"]
+        compare_to: refs/heads/main
+
+g2-e4-prototype:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-4-integration-flux/prototype
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-4-integration-flux/**/*"]
+        compare_to: refs/heads/main
+
+g2-e5-refacto:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-5-pilotage/refacto
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-5-pilotage/**/*"]
+        compare_to: refs/heads/main
+
+g2-e5-prototype:
+  stage: test
+  script:
+    - cd groupe2-15-decembre/equipe-5-pilotage/prototype
+    - python -m unittest discover -v
+  rules:
+    - changes:
+        paths: ["groupe2-15-decembre/equipe-5-pilotage/**/*"]
+        compare_to: refs/heads/main

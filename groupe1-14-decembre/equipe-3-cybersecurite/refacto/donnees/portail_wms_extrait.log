@@ -1,0 +1,7 @@
+2026-12-14T08:00:03 auth user=jdupont ip=192.0.2.10 resultat=SUCCES
+2026-12-14T08:01:10 auth user=mmartin ip=198.51.100.7 resultat=ECHEC mdp=Entrepot2026!
+2026-12-14T08:01:40 auth user=mmartin ip=198.51.100.7 resultat=SUCCES
+2026-12-14T08:02:00 auth user=admin ip=203.0.113.66 resultat=ECHEC mdp=admin
+ligne corrompue sans format
+2026-12-14T08:02:05 auth user=admin ip=203.0.113.66 resultat=ECHEC mdp=123456
+2026-12-14T08:05:00 export user=jdupont ip=192.0.2.10 resultat=SUCCES

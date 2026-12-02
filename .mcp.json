@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "suivi-fm-fictif": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["mcp/serveur_suivi_fm.py"]
+    }
+  }
+}

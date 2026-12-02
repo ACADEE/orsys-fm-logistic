@@ -1,0 +1,21 @@
+2026-12-14T02:00:02 INFO lot=LOT-0001 transporteur=GEODIS-FICTIF debut
+2026-12-14T02:00:21 INFO lot=LOT-0002 transporteur=TRANSALP-FICTIF debut
+2026-12-14T02:00:43 INFO lot=LOT-0001 lignes=1204
+2026-12-14T02:01:02 WARN lot=LOT-0002 motif="poids arrondi ligne 88"
+2026-12-14T02:01:10 ERROR lot=LOT-0002 motif="champ carrier_id manquant ligne 112"
+2026-12-14T02:01:30 ERROR lot=LOT-0002 motif="statut inconnu LOST ligne 140"
+2026-12-14T02:01:57 INFO lot=LOT-0001 fin statut=OK
+2026-12-14T02:02:18 INFO lot=LOT-0002 fin statut=ECHEC
+2026-12-14T02:02:56 INFO lot=LOT-0003 transporteur=RHENUS-FICTIF debut
+### rotation du journal ###
+2026-12-14T02:02:58 INFO lot=LOT-0004 transporteur=GEODIS-FICTIF debut
+2026-12-14T02:03:33 INFO lot=LOT-0003 fin statut=ECHEC
+2026-12-14T02:03:55 ERROR lot=LOT-0004 motif="fichier tronqué : 0 octet reçu"
+2026-12-14T02:04:08 INFO lot=LOT-0004 fin statut=ECHEC
+2026-12-14T02:04:44 INFO lot=LOT-0005 transporteur=TRANSALP-FICTIF debut
+2026-12-14T02:04:48 INFO lot=LOT-0005 lignes=88
+2026-12-14T02:04:56 INFO lot=LOT-0006 transporteur=RHENUS-FICTIF debut
+2026-12-14T02:05:07 ERROR lot=LOT-0006 motif="timeout SFTP après 3 tentatives"
+2026-12-14T02:05:47 INFO lot=LOT-0006 fin statut=OK
+2026-12-14T02:05:55 INFO lot=LOT-0007 transporteur=GEODIS-FICTIF debut
+2026-12-14T02:06:03 INFO lot=LOT-0007 fin statut=OK
